@@ -1,0 +1,73 @@
+
+#include "res.h"
+
+VERSION id 1 "0.4.b3"
+
+//	form id DA_FORM_ID at (2 142 46 16)
+//		button "\003"  id LEFT_BUTTON_ID  at ( 5 2 16 12) font 3
+//		button "\004"  id RIGHT_BUTTON_ID at (25 2 16 12) font 3
+//		button "<-" id LEFT_BUTTON_ID  at ( 5 2 16 auto) font 1
+//		button "->" id RIGHT_BUTTON_ID at (25 2 16 auto) font 1
+
+form id DA_FORM_ID at (2 143 156 18)
+menuid MAIN_MENU_ID
+noframe
+modal
+savebehind
+begin
+	button " "  id LEFT1_BUTTON_ID  at ( 5 3 10 11) noframe
+	button " "  id RIGHT1_BUTTON_ID at (19 3 10 11) noframe
+	button " "  id LEFT2_BUTTON_ID  at (32 3 10 11) noframe
+	button " "  id RIGHT2_BUTTON_ID at (46 3 10 11) noframe
+	formbitmap at ( 2 2 ) bitmap ARROWS_BMP_ID
+
+	button "Copy"  id COPY_BUTTON_ID  at ( 63 3 28 12)
+	button "Cut"   id CUT_BUTTON_ID   at ( 95 3 22 12)
+	button "Paste" id PASTE_BUTTON_ID at (121 3 30 12)
+end
+
+//	button "Cut"   id CUT_BUTTON_ID   at ( 62 2 22 12)
+//	button "Copy"  id COPY_BUTTON_ID  at ( 88 2 28 12)
+//	graffitistateindicator at (47 3)
+
+menu id MAIN_MENU_ID
+begin
+	pulldown "Command"
+	begin
+		menuitem "Start"	id START_MENU_ID
+		menuitem "End"		id END_MENU_ID
+		menuitem SEPARATOR
+		menuitem "Copy"		id COPY_MENU_ID
+		menuitem "Cut"		id CUT_MENU_ID
+		menuitem "Paste"	id PASTE_MENU_ID
+	end
+	pulldown "Help"
+	begin
+		menuitem "About"	id ABOUT_MENU_ID
+	end
+end
+
+
+alert id ERROR_ALERT_ID
+error
+begin
+	title "selection field DA"
+	MESSAGE "No Selected Text."
+	BUTTONS "OK"
+END
+
+BITMAP id ARROWS_BMP_ID "arrows.bmp"
+
+string id DA_HELP_ID ""\
+	"selection field DA\n"\
+	"\tver.0.4.b3\n"\
+	"\n"\
+	"(c)1999-2000 by Hiroshi.Ono\n"\
+	"<pono@post.email.ne.jp>\n"\
+	"\n"\
+	"http://www.vector.co.jp/\n"\
+	"authors/VA001529/\n"\
+	"\n"\
+	"Graffiti Command\n"\
+	"Copy=c, Cut=x, Paste=p or v"
+

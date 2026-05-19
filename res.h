@@ -1,0 +1,28 @@
+
+#define DA_FORM_ID			1000
+#define DA_HELP_ID			1001
+#define OK_BUTTON_ID		1002
+#define ERROR_ALERT_ID		1003
+
+// #define LEFT_BUTTON_ID		1004
+// #define RIGHT_BUTTON_ID		1005
+
+#define CUT_BUTTON_ID		1006
+#define COPY_BUTTON_ID		1007
+#define PASTE_BUTTON_ID		1008
+
+#define ARROWS_BMP_ID		1010
+#define LEFT1_BUTTON_ID		1011
+#define RIGHT1_BUTTON_ID	1012
+#define LEFT2_BUTTON_ID		1013
+#define RIGHT2_BUTTON_ID	1014
+
+#define MAIN_MENU_ID		1020
+#define ABOUT_MENU_ID		1021
+#define START_MENU_ID		1022
+#define END_MENU_ID			1023
+#define CUT_MENU_ID			1024
+#define COPY_MENU_ID		1025
+#define PASTE_MENU_ID		1026
+
+
